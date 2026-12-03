@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1E1810">
+<title>Sibo &amp; Siya Foundation | 100% South African Raw Honey</title>
+<meta name="description" content="Raw, unprocessed South African honey from the Sibo &amp; Siya Foundation. Order online and pay securely.">
+<meta property="og:title" content="Sibo &amp; Siya Foundation | Raw South African Honey">
+<meta property="og:image" content="images/pour-720.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%AF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#D4A21F; --gold-light:#E8C36A; --amber:#9A6210; --brown:#3A2A10;
+  --cream:#FBF5E4; --paper:#FFFDF7; --ink:#1E1810; --line:#E9DDB9;
+  --serif:'Playfair Display',Georgia,'Times New Roman',serif;
+  --sans:'Lato',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+  --pad:clamp(16px,4vw,32px);
+  --gap:clamp(14px,2.5vw,28px);
+  --sec:clamp(44px,8vw,96px);
+  --hdr:60px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hdr) + 12px);-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--sans);font-size:clamp(1rem,.95rem + .25vw,1.125rem);color:var(--ink);background:var(--paper);line-height:1.65;overflow-x:hidden}
+body.lock{overflow:hidden}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:var(--serif);color:var(--brown);line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(2rem,1.2rem + 4vw,3.6rem)}
+h2{font-size:clamp(1.6rem,1.2rem + 2vw,2.6rem)}
+h3{font-size:clamp(1.15rem,1.05rem + .6vw,1.45rem)}
+a{color:var(--amber)}
+.wrap{width:100%;max-width:1200px;margin:0 auto;padding-inline:max(var(--pad),env(safe-area-inset-left)) max(var(--pad),env(safe-area-inset-right))}
+section{padding-block:var(--sec)}
+.cream{background:var(--cream)}
+.center{text-align:center}
+.lead{max-width:40em;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:var(--gold);color:var(--ink);border:2px solid var(--gold);border-radius:999px;padding:10px 26px;font:700 1rem var(--sans);cursor:pointer;text-decoration:none;transition:background .15s}
+.btn:hover{background:var(--gold-light);border-color:var(--gold-light)}
+.btn.alt{background:transparent;color:var(--brown)}
+.btn.alt:hover{background:var(--cream)}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--gold-light);outline-offset:2px}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--ink);color:var(--cream);padding-top:env(safe-area-inset-top)}
+header .wrap{display:flex;align-items:center;gap:14px;height:var(--hdr)}
+.brand{font:700 clamp(1rem,.9rem + .6vw,1.25rem) var(--serif);color:var(--gold);text-decoration:none;margin-right:auto;white-space:nowrap}
+nav#menu{display:flex;gap:26px;align-items:center}
+nav#menu a{color:var(--cream);text-decoration:none;font-weight:700;padding:8px 0}
+nav#menu a:hover{color:var(--gold)}
+.iconbtn{background:none;border:0;color:var(--cream);font:700 1rem var(--sans);cursor:pointer;min-height:44px;padding:0 12px;border-radius:999px}
+.cartbtn{background:var(--gold);color:var(--ink)}
+.burger{display:none;border:1px solid #5a4a2a;font-size:1.3rem;line-height:1}
+
+/* hero */
+.hero{background:var(--ink);color:var(--cream);padding:0}
+.hero .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center;padding-block:clamp(32px,6vw,80px)}
+.hero h1{color:var(--gold)}
+.hero p{max-width:32em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.hero .btn.alt{color:var(--cream)}
+.hero .btn.alt:hover{background:#2c2417}
+.hero figure{margin:0;position:relative}
+.hero img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 40%;border-radius:20px;border:4px solid var(--gold)}
+.hero .tag{position:absolute;left:12px;bottom:12px;background:rgba(30,24,16,.85);color:var(--gold-light);border-radius:999px;padding:5px 14px;font-size:.85rem}
+.badge{display:inline-block;border:1px solid var(--gold);color:var(--gold-light);border-radius:999px;padding:4px 14px;font-size:.85rem;margin-bottom:14px}
+
+/* trust strip */
+.trust{background:var(--gold);color:var(--ink);padding-block:14px;font-weight:700}
+.trust ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 28px;text-align:center}
+
+/* products */
+.grid{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:4/4.2;object-fit:cover;object-position:50% 46%;background:var(--cream)}
+.card .body{padding:18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card p{margin:0}
+.price{font:700 1.5rem var(--serif);color:var(--amber)}
+.card .btn{margin-top:auto}
+.note{font-size:.88rem;color:#6b5a38}
+
+/* steps */
+.steps{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));margin-top:28px}
+.step{background:#fff;border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+.step img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.step div{padding:16px 18px 20px}
+.step b{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--gold);color:var(--ink);margin-right:8px;font-family:var(--sans)}
+.step p{margin:0}
+
+/* banner */
+.banner{position:relative;color:#fff;text-align:center;padding-block:clamp(70px,16vw,190px);background:var(--ink) center/cover no-repeat}
+.banner::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(30,24,16,.55),rgba(30,24,16,.7))}
+.banner .wrap{position:relative}
+.banner h2{color:var(--gold-light);font-size:clamp(1.7rem,1rem + 4vw,3.4rem)}
+.banner p{max-width:34em;margin:0 auto 20px}
+
+/* story */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
+.about img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:18px;border:3px solid var(--gold)}
+
+/* gallery */
+.gallery{display:grid;gap:10px;grid-template-columns:repeat(2,1fr);margin-top:28px}
+.gallery button{padding:0;border:0;background:var(--line);border-radius:14px;overflow:hidden;cursor:zoom-in;aspect-ratio:3/4}
+.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.gallery button:hover img{transform:scale(1.05)}
+@media(min-width:700px){.gallery{grid-template-columns:repeat(3,1fr);gap:14px}.gallery button:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}}
+@media(min-width:1000px){.gallery{grid-template-columns:repeat(4,1fr)}}
+dialog{border:0;background:transparent;padding:0;max-width:96vw;max-height:94vh;overflow:visible}
+dialog::backdrop{background:rgba(10,8,4,.85)}
+dialog img{max-width:96vw;max-height:88vh;border-radius:12px;margin:auto}
+dialog .x{position:absolute;top:-6px;right:-6px;width:44px;height:44px;border-radius:50%;border:0;background:var(--gold);font-size:1.3rem;font-weight:700;cursor:pointer}
+
+/* contact + footer */
+.contact{display:grid;gap:var(--gap);grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));margin-top:24px}
+.contact div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px;word-break:break-word}
+footer{background:var(--ink);color:var(--cream);padding:32px 0 calc(32px + env(safe-area-inset-bottom));font-size:.95rem}
+footer a{color:var(--gold-light)}
+
+/* cart drawer */
+#overlay{position:fixed;inset:0;background:rgba(0,0,0,.55);opacity:0;pointer-events:none;transition:opacity .2s;z-index:40}
+#drawer{position:fixed;top:0;right:0;height:100%;height:100dvh;width:min(460px,100%);background:var(--paper);z-index:50;transform:translateX(100%);transition:transform .25s;display:flex;flex-direction:column;box-shadow:-6px 0 24px rgba(0,0,0,.25);visibility:hidden}
+body.open #drawer{transform:none;visibility:visible}
+body.open #overlay{opacity:1;pointer-events:auto}
+.dhead{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;padding-top:max(14px,env(safe-area-inset-top));border-bottom:1px solid var(--line)}
+.dhead h2{margin:0;font-size:1.4rem}
+.dbody{flex:1;overflow-y:auto;padding:6px 18px 18px;-webkit-overflow-scrolling:touch}
+.dfoot{padding:12px 18px;padding-bottom:max(12px,env(safe-area-inset-bottom));border-top:1px solid var(--line);background:#fff}
+.row{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}
+.qty{display:flex;align-items:center;gap:8px}
+.qty button{width:36px;height:36px;border-radius:50%;border:1px solid var(--gold);background:#fff;cursor:pointer;font-weight:700;font-size:1.1rem}
+.tot{display:flex;justify-content:space-between;padding:3px 0}
+.tot.big{font:700 1.25rem var(--serif);color:var(--brown)}
+label{display:block;font-weight:700;font-size:.9rem;margin-top:12px}
+input,select,textarea{width:100%;min-height:46px;padding:10px;border:1px solid #cdbd8a;border-radius:10px;font:inherit;font-size:16px;background:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.err{color:#9b1c1c;font-weight:700;margin-top:10px}
+
+/* mobile cart bar */
+#bar{display:none}
+
+/* tablet and phone */
+@media(max-width:860px){
+  .burger{display:inline-block}
+  nav#menu{position:fixed;top:calc(var(--hdr) + env(safe-area-inset-top));left:0;right:0;background:var(--ink);flex-direction:column;align-items:stretch;gap:0;padding:6px var(--pad) 16px;border-top:1px solid #3a2f1a;display:none}
+  body.nav nav#menu{display:flex}
+  nav#menu a{padding:14px 4px;border-bottom:1px solid #2c2417}
+  .hero .wrap,.about{grid-template-columns:1fr}
+  .hero figure{order:-1}
+  .hero img{aspect-ratio:16/11;object-position:50% 55%}
+  .about img{order:-1}
+}
+@media(max-width:520px){
+  .hero .ctas .btn{flex:1 1 100%}
+  .two{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr auto}
+  .row>strong{grid-column:2;grid-row:1}
+  .qty{grid-column:1/-1}
+  .iconbtn.cartbtn span.lbl{display:none}
+  #bar.show{display:flex;position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:30;justify-content:space-between;align-items:center;background:var(--ink);color:var(--gold-light);border:2px solid var(--gold);border-radius:999px;padding:12px 20px;font:700 1rem var(--sans);cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+  footer{padding-bottom:calc(84px + env(safe-area-inset-bottom))}
+}
+@media(min-width:1600px){html{font-size:112.5%}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top">Sibo &amp; Siya Foundation</a>
+    <nav id="menu" aria-label="Main">
+      <a href="#shop">Shop</a><a href="#process">How it's made</a><a href="#story">Our story</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    </nav>
+    <button class="iconbtn cartbtn" id="openCart" type="button" aria-label="Open cart">Cart (<span id="count">0</span>)</button>
+    <button class="iconbtn burger" id="burger" type="button" aria-label="Menu" aria-expanded="false">&#9776;</button>
+  </div>
+</header>
+
+<main id="top">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <span class="badge">Raw &amp; unprocessed</span>
+      <h1>100% South African raw honey</h1>
+      <p>Poured straight from our hives into the jar. No heating, no blending, just honey the way the bees made it.</p>
+      <div class="ctas"><a class="btn" href="#shop">Shop honey</a><a class="btn alt" href="#process">See how it's made</a></div>
+    </div>
+    <figure>
+      <img data-img="pour" data-sizes="(max-width:860px) 100vw, 45vw" data-eager alt="Raw honey being poured from a honey tap into a glass jar">
+      <figcaption class="tag">Fresh from the tap</figcaption>
+    </figure>
+  </div>
+</div>
+
+<div class="trust"><div class="wrap"><ul><li>Raw honey</li><li>Locally produced</li><li>Secure card &amp; EFT payment</li><li>Delivery or collection</li></ul></div></div>
+
+<section id="shop" class="cream">
+  <div class="wrap">
+    <h2 class="center">Our honey</h2>
+    <p class="center note">Prices are examples. Edit them in the PRODUCTS list in this file and in functions/api/payfast.js.</p>
+    <div class="grid" id="products"></div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap center">
+    <h2>From hive to jar</h2>
+    <p class="lead">Three simple steps, and nothing added along the way.</p>
+    <div class="steps" style="text-align:left">
+      <div class="step"><img data-img="hive" data-sizes="(max-width:600px) 92vw, 30vw" alt="Honey bees at the entrance of a wooden hive"><div><h3><b>1</b>Bees at work</h3><p>Our colonies forage on local flowers all season long.</p></div></div>
+      <div class="step"><img data-img="comb" data-sizes="(max-width:600px) 92vw, 30vw" alt="Bees crowded on a honeycomb frame"><div><h3><b>2</b>Gentle harvest</h3><p>Frames are collected with care so the colony stays strong.</p></div></div>
+      <div class="step"><img data-img="tap" data-sizes="(max-width:600px) 92vw, 30vw" alt="A bee resting on the honey tap while honey flows"><div><h3><b>3</b>Tap to jar</h3><p>Honey flows from the tap and is jarred by hand, still raw.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<div class="banner" id="banner">
+  <div class="wrap">
+    <h2>Busy as bees, sweet as honey</h2>
+    <p>Every jar supports the work of the Sibo &amp; Siya Foundation. Replace this line with what your sales fund.</p>
+    <a class="btn" href="#shop">Order a jar</a>
+  </div>
+</div>
+
+<section id="story">
+  <div class="wrap about">
+    <img data-img="keepers" data-sizes="(max-width:860px) 92vw, 46vw" alt="Beekeepers in veils inspecting a frame of honeycomb covered in bees">
+    <div>
+      <h2>Our story</h2>
+      <p>Sibo &amp; Siya Foundation keeps bees and bottles honey in Gauteng. Replace this paragraph with the farm's own story: who you are, how you began beekeeping, and what your sales support.</p>
+      <p>Every jar is filled by hand from our honey tap and labelled at home, so each batch carries a little of the season's flowers.</p>
+    </div>
+  </div>
+</section>
+
+<section id="gallery" class="cream">
+  <div class="wrap center">
+    <h2>Life at the hive</h2>
+    <p class="lead">Tap any photo to view it larger.</p>
+    <div class="gallery" id="gal"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap center">
+    <h2>Get in touch</h2>
+    <div class="contact">
+      <div><strong>Visit</strong><br>No54 Singati Sands, Naivasha Rd, Sunninghill, 2157</div>
+      <div><strong>Phone / WhatsApp</strong><br>Add number</div>
+      <div><strong>Email</strong><br>Add email</div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap center">
+    &copy; <span id="yr"></span> Sibo &amp; Siya Foundation. All rights reserved.<br>
+    Payments processed securely by <a href="https://www.payfast.co.za" rel="noopener">PayFast</a>.
+  </div>
+</footer>
+
+<button id="bar" type="button"><span>View cart</span><span id="barTot"></span></button>
+<div id="overlay"></div>
+
+<aside id="drawer" aria-label="Shopping cart" aria-hidden="true">
+  <div class="dhead"><h2>Your cart</h2><button class="btn alt" id="closeCart" type="button" style="min-height:40px;padding:6px 18px">Close</button></div>
+  <div class="dbody">
+    <div id="lines"></div>
+    <div id="checkout" hidden>
+      <h3 style="margin-top:20px">Your details</h3>
+      <div class="two">
+        <div><label for="fn">First name</label><input id="fn" autocomplete="given-name"></div>
+        <div><label for="ln">Last name</label><input id="ln" autocomplete="family-name"></div>
+      </div>
+      <label for="em">Email</label><input id="em" type="email" inputmode="email" autocomplete="email">
+      <label for="ph">Cell number</label><input id="ph" type="tel" inputmode="tel" autocomplete="tel">
+      <label for="mode">Delivery</label>
+      <select id="mode"><option value="deliver">Deliver to me</option><option value="collect">I will collect</option></select>
+      <div id="addrBox"><label for="addr">Delivery address</label><textarea id="addr" rows="3" autocomplete="street-address"></textarea></div>
+      <div class="err" id="err" role="alert"></div>
+      <p class="note">You will be taken to PayFast to complete payment. Card details are never handled by this site.</p>
+    </div>
+  </div>
+  <div class="dfoot" id="dfoot" hidden>
+    <div id="summary"></div>
+    <button class="btn" id="pay" type="button" style="width:100%;margin-top:8px">Pay securely with PayFast</button>
+  </div>
+</aside>
+
+<dialog id="lb" aria-label="Photo viewer"><button class="x" id="lbx" type="button" aria-label="Close">&times;</button><img id="lbimg" alt=""></dialog>
+
+<script>
+// ---- Products: edit here, and mirror ids/prices in functions/api/payfast.js ----
+const PRODUCTS=[
+  {id:"honey-250",name:"Raw Honey 250 g",price:85,desc:"A handy jar for the breakfast table."},
+  {id:"honey-500",name:"Raw Honey 500 g",price:150,desc:"Our most popular size."},
+  {id:"honey-1kg",name:"Raw Honey 1 kg",price:280,desc:"Best value for honey lovers."}
+];
+const DELIVERY_FEE=60; // flat rate; collection is free
+
+// ---- Images: widths available in /images (name-width.jpg) ----
+const IMG={pour:[480,720],drip:[480,720],comb:[480,720],swarm:[480,720],tap:[480,720],bumble:[480,720],pink:[480,720],
+  flower:[480,800],hive:[480,800],jar:[480,800],keepers:[480,800,1200],tapwide:[480,800,1200]};
+const src=(k,w)=>`images/${k}-${w}.jpg`;
+const srcset=k=>IMG[k].map(w=>`${src(k,w)} ${w}w`).join(", ");
+document.querySelectorAll("img[data-img]").forEach(i=>{
+  const k=i.dataset.img;
+  i.srcset=srcset(k);i.sizes=i.dataset.sizes||"100vw";i.src=src(k,IMG[k][0]);
+  if(!("eager" in i.dataset))i.loading="lazy";
+  i.decoding="async";
+});
+// banner background: small on phones, large on desktops
+const setBanner=()=>{const w=innerWidth<700?800:1200;document.getElementById("banner").style.backgroundImage=`url(${src("tapwide",w)})`};
+setBanner();addEventListener("resize",setBanner);
+
+const R=n=>"R"+n.toFixed(2);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+$("yr").textContent=new Date().getFullYear();
+
+$("products").innerHTML=PRODUCTS.map(p=>`
+  <article class="card"><img data-img="jar" data-sizes="(max-width:600px) 92vw, 30vw" alt="${esc(p.name)} jar with Sibo &amp; Siya label" loading="lazy">
+  <div class="body"><h3>${esc(p.name)}</h3><p>${esc(p.desc)}</p><div class="price">${R(p.price)}</div>
+  <button class="btn" data-add="${p.id}" type="button">Add to cart</button></div></article>`).join("");
+document.querySelectorAll("#products img[data-img]").forEach(i=>{i.srcset=srcset("jar");i.sizes=i.dataset.sizes;i.src=src("jar",480)});
+
+const GAL=[["swarm","Bees gathered on a hive frame"],["bumble","A bumblebee on a flower bouquet"],["pink","A bee inside a pink flower"],["drip","Honey dripping from the tap"],["flower","A honey bee on a yellow flower"],["comb","Close-up of bees on comb"],["tap","A bee at the honey tap"],["hive","Bees at the hive entrance"]];
+$("gal").innerHTML=GAL.map(([k,a],n)=>`<button type="button" data-lb="${k}" aria-label="View: ${esc(a)}"><img srcset="${srcset(k)}" sizes="(max-width:699px) 48vw, (max-width:999px) 33vw, 25vw" src="${src(k,480)}" alt="${esc(a)}" loading="lazy" decoding="async"></button>`).join("");
+
+// ---- cart ----
+let cart={};
+try{cart=JSON.parse(localStorage.getItem("cart")||"{}")}catch(e){cart={}}
+const save=()=>{try{localStorage.setItem("cart",JSON.stringify(cart))}catch(e){}};
+const sub=()=>PRODUCTS.reduce((s,p)=>s+p.price*(cart[p.id]||0),0);
+function render(){
+  const ids=PRODUCTS.filter(p=>cart[p.id]>0), n=ids.reduce((s,p)=>s+cart[p.id],0);
+  $("count").textContent=n;
+  $("bar").classList.toggle("show",n>0);
+  $("lines").innerHTML=ids.length?ids.map(p=>`
+    <div class="row"><div><strong>${esc(p.name)}</strong><br><span class="note">${R(p.price)} each</span></div>
+    <strong>${R(p.price*cart[p.id])}</strong>
+    <div class="qty"><button data-dec="${p.id}" aria-label="Fewer ${esc(p.name)}">&minus;</button><span>${cart[p.id]}</span><button data-inc="${p.id}" aria-label="More ${esc(p.name)}">+</button></div></div>`).join(""):"<p>Your cart is empty. Add a jar of honey to get started.</p>";
+  const del=$("mode").value==="deliver"&&ids.length?DELIVERY_FEE:0,s=sub();
+  $("summary").innerHTML=ids.length?`<div class="tot"><span>Subtotal</span><span>${R(s)}</span></div><div class="tot"><span>Delivery</span><span>${del?R(del):"Free"}</span></div><div class="tot big"><span>Total</span><span>${R(s+del)}</span></div>`:"";
+  $("barTot").textContent=ids.length?R(s+del):"";
+  $("checkout").hidden=$("dfoot").hidden=!ids.length;
+  $("addrBox").hidden=$("mode").value!=="deliver";
+  save();
+}
+const openCart=()=>{document.body.classList.add("open","lock");$("drawer").setAttribute("aria-hidden","false")};
+const closeCart=()=>{document.body.classList.remove("open","lock");$("drawer").setAttribute("aria-hidden","true")};
+const setNav=o=>{document.body.classList.toggle("nav",o);$("burger").setAttribute("aria-expanded",o)};
+
+document.addEventListener("click",e=>{
+  const t=e.target.closest("button,a,[data-lb]");if(!t)return;
+  if(t.dataset.add){cart[t.dataset.add]=(cart[t.dataset.add]||0)+1;render();openCart()}
+  else if(t.dataset.inc){cart[t.dataset.inc]++;render()}
+  else if(t.dataset.dec){cart[t.dataset.dec]=Math.max(0,cart[t.dataset.dec]-1);render()}
+  else if(t.id==="openCart"||t.id==="bar")openCart();
+  else if(t.id==="closeCart")closeCart();
+  else if(t.id==="burger")setNav(!document.body.classList.contains("nav"));
+  else if(t.closest("#menu"))setNav(false);
+  else if(t.dataset.lb){const k=t.dataset.lb,w=IMG[k][IMG[k].length>2?1:IMG[k].length-1];$("lbimg").src=src(k,w);$("lbimg").alt=t.querySelector("img").alt;$("lb").showModal()}
+  else if(t.id==="lbx")$("lb").close();
+});
+$("overlay").addEventListener("click",closeCart);
+$("lb").addEventListener("click",e=>{if(e.target.id==="lb")$("lb").close()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeCart();setNav(false)}});
+addEventListener("resize",()=>{if(innerWidth>860)setNav(false)});
+$("mode").addEventListener("change",render);
+
+$("pay").addEventListener("click",async()=>{
+  const err=$("err");err.textContent="";
+  const d={first:$("fn").value.trim(),last:$("ln").value.trim(),email:$("em").value.trim(),phone:$("ph").value.trim(),mode:$("mode").value,address:$("addr").value.trim()};
+  const fail=m=>{err.textContent=m;err.scrollIntoView({block:"center",behavior:"smooth"})};
+  if(!d.first||!d.last)return fail("Please enter your first and last name.");
+  if(!/^\S+@\S+\.\S+$/.test(d.email))return fail("Please enter a valid email address.");
+  if(d.phone.replace(/\D/g,"").length<9)return fail("Please enter a valid cell number.");
+  if(d.mode==="deliver"&&d.address.length<8)return fail("Please enter your delivery address.");
+  const items=PRODUCTS.filter(p=>cart[p.id]>0).map(p=>({id:p.id,qty:cart[p.id]}));
+  if(!items.length)return;
+  const btn=$("pay");btn.disabled=true;btn.textContent="Redirecting to PayFast...";
+  try{
+    const r=await fetch("/api/payfast",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({items,customer:d})});
+    if(!r.ok)throw new Error((await r.json()).error||"Could not start payment");
+    const {action,fields}=await r.json();
+    const f=document.createElement("form");f.method="POST";f.action=action;
+    for(const [k,v] of Object.entries(fields)){const i=document.createElement("input");i.type="hidden";i.name=k;i.value=v;f.appendChild(i)}
+    document.body.appendChild(f);f.submit();
+  }catch(ex){fail(ex.message);btn.disabled=false;btn.textContent="Pay securely with PayFast"}
+});
+
+if(location.hash==="#thanks"){cart={};save();alert("Thank you! Your payment was received. We will be in touch about your order.")}
+render();
+</script>
+</body>
+</html>
