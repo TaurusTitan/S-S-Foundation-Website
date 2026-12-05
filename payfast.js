@@ -5,9 +5,9 @@
 
 // Server-side price list: the browser is never trusted for amounts.
 const PRODUCTS = {
-  "honey-250": { name: "Raw Honey 250 g", price: 85 },
-  "honey-500": { name: "Raw Honey 500 g", price: 150 },
-  "honey-1kg": { name: "Raw Honey 1 kg", price: 280 },
+  "honey-eucalyptus": { name: "Eucalyptus Raw Honey 500 ml", price: 150 },
+  "honey-macadamia": { name: "Macadamia Raw Honey 500 ml", price: 150 },
+  "honey-multiflora": { name: "Multi-Flora Raw Honey 500 ml", price: 150 },
 };
 const DELIVERY_FEE = 60;
 const MIN_QTY = 6; // minimum jars per order

@@ -57,7 +57,7 @@
 <section id="shop" class="cream">
   <div class="wrap">
     <h2 class="center">Our honey</h2>
-    <p class="center"><span class="minnote">Minimum order: 6 jars (any mix of sizes)</span></p>
+    <p class="center"><span class="minnote">Minimum order: 6 jars (any mix of varieties)</span></p>
     <p class="center note">Prices are examples. Edit them in the PRODUCTS list in this file and in functions/api/payfast.js.</p>
     <div class="grid" id="products"></div>
     <div class="info">
@@ -160,9 +160,9 @@
 <script>
 // ---- Products: edit here, and mirror ids/prices in functions/api/payfast.js ----
 const PRODUCTS=[
-  {id:"honey-250",name:"Raw Honey 250 g",price:85,desc:"A handy jar for the breakfast table."},
-  {id:"honey-500",name:"Raw Honey 500 g",price:150,desc:"Our most popular size."},
-  {id:"honey-1kg",name:"Raw Honey 1 kg",price:280,desc:"Best value for honey lovers."}
+  {id:"honey-eucalyptus",name:"Eucalyptus Raw Honey 500 ml",price:150,desc:"Raw honey from eucalyptus blossom."},
+  {id:"honey-macadamia",name:"Macadamia Raw Honey 500 ml",price:150,desc:"Raw honey from macadamia blossom."},
+  {id:"honey-multiflora",name:"Multi-Flora Raw Honey 500 ml",price:150,desc:"Raw honey from a blend of many flower sources."}
 ];
 const DELIVERY_FEE=60; // flat rate placeholder; collection is free
 const MIN_QTY=6;      // minimum jars per order
